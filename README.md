@@ -11,5 +11,5 @@ python3 -m http.server 4196
 
 ## Deploy
 
-Hosted on Vercel from the `main` branch (framework preset "Other", no build command). `vercel.json` sets the security
-headers and lets www.tech-lead.in embed the site as a live demo. Intended address: https://random.tech-lead.in
+Same plan as SmashLog: every push to `main` runs `.github/workflows/deploy.yml`, which uploads the site to the Azure
+Static Web App `tossup` (https://random.tech-lead.in). The app and its domain are declared in `platform/projects.yaml`.

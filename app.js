@@ -64,7 +64,9 @@
 
   function showSaved(ok) {
     const el = $('#saved');
-    el.textContent = ok ? '✓ Saved on this device' : '⚠ Not saved. This browser is blocking storage.';
+    // Say it once there is something of the visitor's own to keep.
+    const own = state.lists.some((l) => !l.example);
+    el.textContent = !ok ? '⚠ Not saved. This browser is blocking storage.' : own ? '✓ Saved for next time' : '';
     el.classList.toggle('failed', !ok);
   }
 
@@ -490,7 +492,6 @@
     const left = current.items.filter((i) => !i.used).length;
     renderTabs();
     renderChips();
-    $('#exampleNote').hidden = !current.example;
     $('#listName').value = current.name;
     $('#norepeat').checked = current.norepeat;
     $('#count').textContent = current.norepeat && left && left < current.items.length
