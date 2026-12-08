@@ -178,6 +178,13 @@ input:focus { outline: none; border-color: var(--coral); }
 .facts a { margin-top: auto; font-size: .76rem; color: var(--muted); }
 .facts a:hover { color: var(--text); }
 
+.bets { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.bets article { display: flex; flex-direction: column; gap: 6px; padding: 28px; border-radius: 26px; background: var(--glass); border: 1px solid var(--line); }
+.bets h3 { font: 400 1.7rem/1.15 var(--serif); margin-bottom: 8px; color: var(--gold); }
+.bets p { color: var(--muted); }
+.bets b { color: var(--text); }
+.bets a { margin-top: auto; padding-top: 12px; font-size: .76rem; color: var(--muted); }
+.bets + .punch { margin: 24px auto 0; max-width: 620px; color: var(--text); }
 .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .cases article { text-align: center; padding: 32px 22px; border-radius: 26px; background: var(--glass); border: 1px solid var(--line); }
 .cases i { font-style: normal; font-size: 2.2rem; }
@@ -207,7 +214,7 @@ dialog::backdrop { background: rgba(6, 4, 12, .7); backdrop-filter: blur(6px); }
 @media (max-width: 920px) {
   .workspace { grid-template-columns: minmax(0, 1fr); }
   .stage { order: -1; min-height: 0; }
-  .facts, .cases { grid-template-columns: 1fr; }
+  .facts, .cases, .bets { grid-template-columns: 1fr; }
   .grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 620px) {
