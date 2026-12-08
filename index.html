@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TossUp — Sometimes random is best</title>
-  <meta name="description" content="Two offers, three career paths and no way to know where they lead? Shortlist the good ones and let chance break the tie. Free, no sign-up.">
+  <meta name="description" content="Stuck between good options? Add them, spin, move. Free, no sign-up.">
   <meta name="theme-color" content="#0b0914">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23ff8a65'/%3E%3Cg fill='%230b0914'%3E%3Ccircle cx='10' cy='10' r='3'/%3E%3Ccircle cx='16' cy='16' r='3'/%3E%3Ccircle cx='22' cy='22' r='3'/%3E%3C/g%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,36 +20,16 @@
   <header class="nav">
     <a class="brand" href="#top"><span class="die" aria-hidden="true"><b></b><b></b><b></b></span>TossUp</a>
     <nav>
-      <a href="#why">Why random</a>
-      <a href="#when">When to use it</a>
+      <a href="#why">Why it works</a>
       <a href="#uses">Ideas</a>
-      <a class="btn small" href="#play">Try it</a>
     </nav>
   </header>
 
   <main id="top">
-    <!-- Hero -->
-    <section class="hero">
-      <p class="eyebrow">For people with more than one good future</p>
-      <h1>Sometimes,<br><em>random</em> is best.</h1>
-      <p class="lede">Two offers. Three career paths. An opening you didn't see coming.
-        Your talent put them in front of you, but it can't show you <em>where each one leads</em>.
-        When the evidence runs out, let chance break the tie and start walking.</p>
-      <p class="deciding">Can't decide <span id="rotator">which offer to take</span>?</p>
-      <div class="cta">
-        <a class="btn" href="#play">Decide for me <span aria-hidden="true">→</span></a>
-        <a class="btn ghost" href="#why">Why would I do that?</a>
-      </div>
-      <ul class="trust">
-        <li>Free</li><li>No sign-up</li><li>Your lists stay on your device</li>
-      </ul>
-    </section>
-
-    <!-- Tool -->
     <section id="play" class="play">
-      <div class="head">
-        <p class="eyebrow">Try it now</p>
-        <h2>Hand it over to <em>chance</em></h2>
+      <div class="hero">
+        <h1>Sometimes, <em>random</em> is best.</h1>
+        <p>Two good options? Stop circling. Spin, and move.</p>
       </div>
 
       <div class="panel">
@@ -62,7 +42,6 @@
         <div class="workspace">
           <aside class="controls">
             <div id="choiceControls">
-              <p class="label">Start with an idea</p>
               <div class="presets" id="presets"></div>
 
               <form id="addForm" class="add">
@@ -111,7 +90,6 @@
             </div>
 
             <button type="button" class="btn go" id="go">Spin the wheel</button>
-            <p class="muted hint" id="hint">or press the space bar</p>
           </div>
         </div>
 
@@ -123,146 +101,65 @@
       </div>
     </section>
 
-    <!-- Regret loop -->
-    <section id="loop" class="loop">
-      <div class="head">
-        <p class="eyebrow">The regret loop</p>
-        <h2>One mistake quietly<br><em>writes the next.</em></h2>
-        <p class="sub">Biased judgment isn't wrong at random. It's wrong in a pattern, and regret keeps redrawing it.</p>
-      </div>
-      <ol class="method">
-        <li><b>You jump early</b>You cash out at the first gain. It keeps climbing without you.</li>
-        <li><b>You overcorrect</b>Next time you refuse to be early. You hold on, and watch it fall.</li>
-        <li><b>You freeze</b>Now both moves feel like mistakes, and fear makes the choice for you.</li>
-      </ol>
-      <div class="split">
-        <div class="yes">
-          <h3>A fair draw has no memory</h3>
-          <p>Between two options you truly can't tell apart, it picks the better one half the time on average. Last month's regret can't drag that lower.</p>
-        </div>
-        <div class="algo">
-          <h3>Computers use the same trick</h3>
-          <p>Quicksort with a fixed rule for picking its pivot can hit its worst case every time on the wrong input. Pick the pivot at random and no input can reliably trap it: expected time stays around <em>n log n</em>.</p>
-        </div>
-      </div>
-      <p class="caveat">Investors show the pattern: they tend to <a href="https://faculty.haas.berkeley.edu/odean/papers/disposition/disposition.html" target="_blank" rel="noopener">sell winners and hold losers ↗</a>, and <a href="https://newsroom.haas.berkeley.edu/research/buying-same-stock-again-pride-and-regret-drive-investors-decisions/" target="_blank" rel="noopener">let past regret steer what they buy again ↗</a>. This is about how minds work, not investment advice.</p>
-    </section>
-
-    <!-- Why -->
     <section id="why" class="why">
-      <div class="head">
-        <p class="eyebrow">Why random works</p>
-        <h2>Analysis needs data.<br><em>Your future hasn't made any yet.</em></h2>
-        <p class="sub">You can compare salaries and job titles. You can't compare the people you'd meet, the doors that would open, or who you'd become. Past that line, more thinking isn't more insight.</p>
-      </div>
+      <h2>One bad call <em>writes the next.</em></h2>
+      <ol class="loopline">
+        <li>Sold too early</li>
+        <li>Held too long</li>
+        <li>Now you freeze</li>
+      </ol>
+      <p class="punch">A random pick has no memory. No regret, no overcorrecting.</p>
 
       <div class="facts">
         <article>
           <strong>+20%</strong>
-          <h3>Better offer, worse feeling</h3>
-          <p>Graduates who hunted for the very best job landed starting salaries about 20% higher, yet felt less satisfied and more stressed than those who settled for good enough.</p>
-          <a href="https://business.columbia.edu/sites/default/files-efs/pubfiles/874/874.pdf" target="_blank" rel="noopener">Iyengar, Wells &amp; Schwartz, 2006 ↗</a>
+          <p>Job hunters chasing “the best” earned more, and felt worse.</p>
+          <a href="https://business.columbia.edu/sites/default/files-efs/pubfiles/874/874.pdf" target="_blank" rel="noopener">Study ↗</a>
         </article>
         <article>
           <strong>Heads</strong>
-          <h3>The coin that said “change”</h3>
-          <p>People torn over a decision tossed a coin. On big ones, such as quitting a job, those it pushed towards change were happier six months later.</p>
-          <a href="https://www.nber.org/papers/w22487" target="_blank" rel="noopener">Levitt, coin-toss field experiment ↗</a>
+          <p>A coin nudged people to make a big change. Six months on, they were happier.</p>
+          <a href="https://www.nber.org/papers/w22487" target="_blank" rel="noopener">Experiment ↗</a>
         </article>
         <article>
-          <strong>19,000</strong>
-          <h3>You can't predict future you</h3>
-          <p>Across more than 19,000 people aged 18 to 68, most admitted they had changed a lot, yet expected to change little from here. You're choosing for someone you haven't met.</p>
-          <a href="https://psychology.fas.harvard.edu/publications/end-history-illusion" target="_blank" rel="noopener">The end of history illusion, 2013 ↗</a>
-        </article>
-        <article>
-          <strong>Luck</strong>
-          <h3>Careers run on chance</h3>
-          <p>The “planned happenstance” theory of careers says unplanned events shape our paths, and that curiosity and flexibility turn them into opportunities.</p>
-          <a href="https://blogs.lse.ac.uk/careers/2019/04/30/how-planned-happenstance-can-help-your-career" target="_blank" rel="noopener">Mitchell, Levin &amp; Krumboltz, 1999 ↗</a>
-        </article>
-        <article>
-          <strong>2013</strong>
-          <h3>Even science draws lots</h3>
-          <p>New Zealand's health research funder began using a lottery for some grants: screen for quality first, then let chance choose among those that pass.</p>
-          <a href="https://www.nature.com/nature-index/news/science-funders-gamble-on-grant-lotteries" target="_blank" rel="noopener">Nature Index ↗</a>
-        </article>
-        <article>
-          <strong>400s BC</strong>
-          <h3>Athens trusted the lottery</h3>
-          <p>Ancient Athenians filled many public offices by drawing lots. Chance was their answer to bias, lobbying and endless argument.</p>
-          <a href="https://en.wikipedia.org/wiki/Sortition" target="_blank" rel="noopener">Sortition ↗</a>
+          <strong>n log n</strong>
+          <p>Even computers do it. Random picks keep quicksort out of its worst-case trap.</p>
+          <a href="https://en.wikipedia.org/wiki/Quicksort" target="_blank" rel="noopener">Algorithm ↗</a>
         </article>
       </div>
-      <p class="caveat">None of this says a coin beats good evidence. It says that once your options are close, <em>moving</em> can matter more than deliberating.</p>
 
-      <div class="perks">
-        <div><span>01</span><h3>Ends the paralysis</h3><p>Months of weighing is a choice too. It keeps you exactly where you are.</p></div>
-        <div><span>02</span><h3>Starts producing data</h3><p>You learn what a path is like by walking it, not by ranking it.</p></div>
-        <div><span>03</span><h3>Surfaces your gut</h3><p>Hoping it lands somewhere else? Good. Now you know your answer.</p></div>
-        <div><span>04</span><h3>Quiets the second-guessing</h3><p>There was no perfect calculation to get wrong. Your job is to make it work.</p></div>
-        <div><span>05</span><h3>Counters caution</h3><p>Staying put always feels safest. A push from outside helps you move.</p></div>
-        <div><span>06</span><h3>Saves your best thinking</h3><p>Spend it on doing the thing well, not on splitting near-equals.</p></div>
-      </div>
-    </section>
-
-    <!-- When -->
-    <section id="when" class="when">
-      <div class="head">
-        <p class="eyebrow">What it is, and what it isn't</p>
-        <h2>Think first.<br><em>Then let go.</em></h2>
-      </div>
-      <ol class="method">
-        <li><b>Shortlist</b>Keep only the paths you'd be glad to take.</li>
-        <li><b>Check</b>Rule out dealbreakers with the facts you do have.</li>
-        <li><b>Draw</b>Still level? Spin, and notice how the result feels.</li>
-      </ol>
       <div class="split">
         <div class="yes">
-          <h3>Leave it to chance when</h3>
+          <h3>Spin it when</h3>
           <ul>
-            <li>Every option on the list is one you'd accept</li>
-            <li>You've done the homework and they're still level</li>
-            <li>The outcome depends on things nobody can know yet</li>
-            <li>Waiting longer has its own cost</li>
-            <li>A group needs something fair, fast</li>
+            <li>You'd be fine with any of them</li>
+            <li>You can't know which wins</li>
+            <li>Waiting is costing you</li>
           </ul>
         </div>
         <div class="no">
-          <h3>Keep thinking when</h3>
+          <h3>Don't when</h3>
           <ul>
             <li>Health, safety or the law is at stake</li>
-            <li>You haven't looked into the options yet</li>
-            <li>A bad draw would leave you unable to pay the bills</li>
-            <li>One option is clearly better once you look</li>
-            <li>Others carry the risk and haven't agreed to it</li>
+            <li>You can't afford the bad outcome</li>
+            <li>One is clearly better</li>
           </ul>
         </div>
       </div>
-      <p class="rule">The rule of thumb: <em>you choose the options, chance only breaks the tie.</em></p>
     </section>
 
-    <!-- Uses -->
     <section id="uses" class="uses">
-      <div class="head">
-        <p class="eyebrow">Ideas to steal</p>
-        <h2>Tap one and <em>go</em></h2>
-      </div>
+      <h2>Stuck on <em>what?</em></h2>
       <div class="grid" id="useGrid"></div>
     </section>
 
-    <!-- Final CTA -->
     <section class="final">
-      <h2>Your next chapter won't pick itself.</h2>
-      <p>Put your shortlist on the wheel.</p>
-      <a class="btn" href="#play">Try TossUp now <span aria-hidden="true">→</span></a>
+      <h2>Stop thinking. <em>Start moving.</em></h2>
+      <a class="btn" href="#play">Spin now</a>
     </section>
   </main>
 
-  <footer>
-    <span><b>TossUp</b> · Sometimes random is best.</span>
-    <span>Picks use your browser's cryptographic random generator, so every choice has an equal chance.</span>
-  </footer>
+  <footer><b>TossUp</b> · Sometimes random is best.</footer>
 
   <dialog id="result" aria-labelledby="resultValue">
     <p class="eyebrow">Chance has spoken</p>

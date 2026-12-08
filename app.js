@@ -8,26 +8,20 @@
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const IDEAS = [
-    { icon: '🧭', name: 'Career path', blurb: 'Several futures look good. Try one on.', items: ['Product role', 'Data science', 'Higher studies', 'Start a business', 'Go deeper'] },
-    { icon: '💼', name: 'Job offers', blurb: 'The pros and cons came out even.', items: ['The startup', 'The big company', 'The remote role', 'The role abroad'] },
-    { icon: '🚪', name: 'Opportunities', blurb: 'Pick one door and give it a real go.', items: ['Side project', 'Certification', 'Switch teams', 'Freelance gig', 'Mentoring'] },
-    { icon: '🌱', name: 'What to learn', blurb: 'Stop comparing courses. Begin one.', items: ['AI', 'Public speaking', 'A new language', 'Design', 'Writing'] },
-    { icon: '🍜', name: 'What to eat', blurb: 'End the “I don\'t mind, you pick” loop.', items: ['Biryani', 'Pizza', 'Sushi', 'Tacos', 'Dosa', 'Ramen'] },
-    { icon: '📚', name: 'Study plan', blurb: 'Stop planning which subject. Start one.', items: ['Maths', 'Physics', 'History', 'Coding practice', 'Revision'] },
-    { icon: '🎬', name: 'Movie night', blurb: 'Pick a genre before the food gets cold.', items: ['Comedy', 'Thriller', 'Sci-fi', 'Animation', 'Documentary'] },
-    { icon: '🌤️', name: 'Weekend', blurb: 'Give a free day a direction.', items: ['Long walk', 'Visit a museum', 'Cook something new', 'Call a friend', 'Read in a café', 'Do nothing, proudly'] },
-    { icon: '🏋️', name: 'Workout', blurb: 'The best one is the one you start.', items: ['Run', 'Strength', 'Yoga', 'Cycling', 'Swim'] },
-    { icon: '✅', name: 'Next task', blurb: 'Everything urgent? Draw one and begin.', items: ['Reply to emails', 'Deep work block', 'Tidy the desk', 'Fix that one bug', 'Plan tomorrow'] },
-    { icon: '🧑‍🤝‍🧑', name: 'Who goes first', blurb: 'Fair turns with zero arguments.', items: ['Player 1', 'Player 2', 'Player 3', 'Player 4'] },
-    { icon: '🪙', name: 'Yes or no', blurb: 'Watch how you feel when it lands.', items: ['Yes', 'No'] },
+    { icon: '🧭', name: 'Career path', items: ['Product role', 'Data science', 'Higher studies', 'Own business', 'Go deeper'] },
+    { icon: '💼', name: 'Job offers', items: ['The startup', 'The big company', 'The remote role', 'The role abroad'] },
+    { icon: '🌱', name: 'What to learn', items: ['AI', 'Public speaking', 'A new language', 'Design', 'Writing'] },
+    { icon: '🍜', name: 'What to eat', items: ['Biryani', 'Pizza', 'Sushi', 'Tacos', 'Dosa', 'Ramen'] },
+    { icon: '📚', name: 'Study plan', items: ['Maths', 'Physics', 'History', 'Coding practice', 'Revision'] },
+    { icon: '🎬', name: 'Movie night', items: ['Comedy', 'Thriller', 'Sci-fi', 'Animation', 'Documentary'] },
+    { icon: '🌤️', name: 'Weekend', items: ['Long walk', 'Museum', 'Cook something new', 'Call a friend', 'Do nothing'] },
+    { icon: '🪙', name: 'Yes or no', items: ['Yes', 'No'] },
   ];
 
   const NOTES = [
-    'Now give it one small step this week.',
-    'Felt a little let down? Trust that, and pick the other one.',
-    'It was always a good option. You put it on the list.',
-    'Stop comparing. Start finding out.',
-    'The draw is done. Making it work is the part you control.',
+    'Done. Take the first step today.',
+    'Secretly hoping for another? Pick that one.',
+    'No second-guessing. Go.',
   ];
 
   /* ---------- Fair randomness ---------- */
@@ -122,10 +116,10 @@
       ctx.fillStyle = '#17101f';
       ctx.textAlign = 'right';
       ctx.textBaseline = 'middle';
-      const room = r - 72;
+      const room = r - (size < 340 ? 54 : 72);
       let text = label;
       while (text.length > 1 && ctx.measureText(text).width > room) text = text.slice(0, -2) + '…';
-      ctx.fillText(text, r - 18, 0);
+      ctx.fillText(text, r - (size < 340 ? 12 : 18), 0);
       ctx.restore();
     });
     ctx.restore();
@@ -417,7 +411,7 @@
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'use';
-    for (const [tag, text] of [['i', idea.icon], ['b', idea.name], ['span', idea.blurb]]) {
+    for (const [tag, text] of [['i', idea.icon], ['b', idea.name]]) {
       const el = document.createElement(tag);
       el.textContent = text;
       b.append(el);
@@ -468,21 +462,6 @@
     e.preventDefault();
     pick();
   });
-
-  /* ---------- Hero rotator ---------- */
-  const PHRASES = ['which offer to take', 'which career to try', 'what to learn next', 'which city to move to', 'which idea to build', 'what to eat'];
-  let phrase = 0;
-  if (!calm) {
-    setInterval(() => {
-      const el = $('#rotator');
-      el.classList.add('out');
-      setTimeout(() => {
-        phrase = (phrase + 1) % PHRASES.length;
-        el.textContent = PHRASES[phrase];
-        el.classList.remove('out');
-      }, 250);
-    }, 2400);
-  }
 
   /* ---------- Backdrop & confetti ---------- */
   const stars = $('#stars');
